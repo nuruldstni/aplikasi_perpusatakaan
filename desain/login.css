@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(90deg, #add8e6 50%, skyblue 40.1%);
+}
+
+.container {
+    width: 60%;
+    height: 480PX;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container img {
+    padding-right: 50px;
+    padding-top: 90px;
+}
+
+.container-login {
+    width: 50%;
+    height: 100%;
+}
+
+.judul {
+    padding-top: 75px;
+    text-align: center;
+}
+
+hr {
+    border-top: 2px solid #00ced1;
+    width: 70%;
+    margin-top: 10px;
+    margin-left: 65px;
+}
+
+.bran {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.judul-form {
+    font-weight: bold;
+    padding-left: 65px;
+}
+
+form {
+    padding-left: 68px;
+}
+
+.notiv {
+    padding-top: 20px;
+}
+
+.input {
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.tombol {
+    width: 270px;
+    background-color: skyblue;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tombol:hover {
+    background-color: royalblue;
+}
